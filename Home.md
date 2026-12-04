@@ -22,6 +22,7 @@ Un réacteur animé, toujours visible dans un coin de l'écran, montre ce qu'il 
 
 ## En vidéo
 
+- [Nouveau : la présentation de Jarvis (9 min)](https://youtu.be/8PO623X-7fw) : J'ai un JARVIS sur mon PC : il fait TOUT à la voix (gratuit, en français).
 - [Installer et utiliser Jarvis de A à Z (13 min)](https://youtu.be/yesA0x9CbMM) : le tutoriel complet, version 1.73.
 - [Tout ce qu'il sait faire (20 min)](https://www.youtube.com/watch?v=xOM06Lr_elk).
 - [La conversation vocale (3 min)](https://youtu.be/37qGZVvGeFQ).
