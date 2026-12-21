@@ -13,6 +13,8 @@
 - [[Jarvis sur la tablette|Tablette]]
 
 **En cas de souci**
+
+- [Communauté Discord](https://discord.gg/7y6fTYR5VP)
 - [[Mises à jour et dépannage|Mises-a-jour-et-depannage]]
 - [[Désinstaller|Desinstaller]]
 - [[Questions fréquentes|FAQ]]

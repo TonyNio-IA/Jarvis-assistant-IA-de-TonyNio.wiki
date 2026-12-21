@@ -2,7 +2,7 @@
 
 ## Les mises à jour
 
-Au démarrage, Jarvis regarde s'il existe une nouvelle version. S'il en trouve une, il te le dit et te demande s'il peut l'installer ; il ne fait rien sans ton « oui ». Seules les mises à jour importantes s'installent sans question. Tes réglages, ta mémoire, tes rappels et tes listes sont gardés.
+Jarvis vérifie les mises à jour au démarrage. Une version facultative demande ton accord. Une mise à jour obligatoire peut démarrer automatiquement, parfois après un délai. La 2.18 précise dans le diagnostic ce qui retarde son lancement. Tes réglages, souvenirs, rappels et listes sont conservés.
 
 À la voix : « **cherche les mises à jour** », « **mets-toi à jour** », « **quelle est ta version ?** », « **quoi de neuf ?** ».
 
@@ -13,7 +13,7 @@ Depuis la 2.02, quand une mise à jour échoue, Jarvis cherche pourquoi (place s
 Dans tous les cas, tu peux faire la mise à jour à la main, en deux minutes. **Tes réglages, profils et souvenirs sont gardés.**
 
 1. Ouvre le **Terminal** (touche Windows + X, puis « Terminal »).
-2. Colle cette ligne $\color{limegreen}{\textsf{\textbf{(méthode recommandée, elle marche sur tous les PC)}}}$, puis appuie sur Entrée :
+2. Colle cette ligne $\color{limegreen}{\textsf{\textbf{(méthode recommandée)}}}$, puis appuie sur Entrée :
 
 ```
 $f="$env:TEMP\Installer-Jarvis.bat"; iwr https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/releases/latest/download/Installer-Jarvis.bat -OutFile $f; Start-Process $f
@@ -23,9 +23,13 @@ $f="$env:TEMP\Installer-Jarvis.bat"; iwr https://github.com/TonyNio-IA/Jarvis-as
 
 Ensuite, les mises à jour se font de nouveau toutes seules. Voir aussi [la discussion épinglée](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/discussions/1).
 
+## Le micro ne répond plus
+
+Écris dans la fenêtre de discussion au-dessus du réacteur. En 2.18, Jarvis réessaie de joindre le périphérique. Écris « change de micro » pour choisir une autre entrée. Vérifie aussi le micro sélectionné et son niveau dans les paramètres de son de Windows. Si le problème revient à la sortie de veille, précise-le dans **Aide → Assistance**.
+
 ## Autres soucis
 
-- **Windows bloque le fichier d'installation** : utilise la ligne du Terminal ci-dessus (voir [[Installation]]).
+- **Windows bloque le fichier** — Garde les protections actives et vérifie la provenance du fichier. Voir [[Installation]].
 - **Jarvis n'entend pas ou comprend mal** : « fais un diagnostic » vérifie le micro, le haut-parleur, la reconnaissance vocale, l'assistant IA, la connexion et le disque (aussi dans Réglages, **Mon PC**, partie Santé). Tu peux lui apprendre tes mots : « quand tu entends mes mots, c'est mets-moi ».
 - **Un assistant IA ne répond pas** : Jarvis dit pourquoi ; voir [[Assistants IA|Assistants-IA]].
 - **PC modeste** : le **mode léger** (Réglages, Apparence ou Mon PC) remet l'ancien réacteur, plus économe.

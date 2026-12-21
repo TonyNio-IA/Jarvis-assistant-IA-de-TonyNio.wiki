@@ -12,6 +12,14 @@ Commence chaque phrase par « **Jarvis** ». Les exemples ci-dessous ne sont pas
 - **Calculs et conversions** : « combien font 15 % de 80 ? », « 3 miles en kilomètres », « 50 dollars en euros ».
 - **Son** : « monte le son », « baisse le son de Chrome », « mets le son de Spotify à 30 », « coupe le son de Discord ».
 
+## Exemples en 2.18
+
+- **Météo** — Après « Quel temps fait-il à Paris ? », tu peux enchaîner avec « Et Nantes ? » ou rectifier avec « Lyon plutôt ».
+- **Mémoire et rappels** — Jarvis distingue mieux une information à retenir, comme « je dois porter des lunettes », d’une tâche à faire à une heure précise.
+- **Fermeture des programmes** — « Ferme tous les programmes en cours » annonce les fenêtres concernées et attend ton accord. Les modes enfant et invité bloquent cette action.
+- **Commandes incomplètes** — Si tu dis « Ouvre une… », Jarvis te demande quel fichier, site ou programme ouvrir. Pour choisir une autre entrée audio, écris « change de micro ».
+- **Discord** — « Jarvis, ouvre ton Discord » ouvre l’invitation au serveur de Jarvis.
+
 ## Le PC
 
 - **Applications** : « ouvre WinRAR » (toute application du menu Démarrer), « ferme Chrome », « ferme tout » (après confirmation).
@@ -20,7 +28,7 @@ Commence chaque phrase par « **Jarvis** ». Les exemples ci-dessous ne sont pas
 - **Texte copié** : « lis ce que j'ai copié », « résume le texte copié », « traduis le texte sélectionné en anglais », « corrige le texte copié ».
 - **Dictée et raccourcis** : « dicte : je serai là dans dix minutes », « appuie sur entrée », « copie », « colle », « annule ça », « enregistre ».
 - **Windows** : « active le mode sombre », « active le Bluetooth », « luminosité à 60 », « verrouille le PC ».
-- **État du PC** : « état du PC », « pourquoi ça rame ? », « fais un diagnostic ».
+- **État du PC** : « état du PC », « fais un diagnostic ».
 - **Éteindre** : « éteins l'ordinateur », « redémarre l'ordinateur », « mets l'ordinateur en veille » : Jarvis demande toujours confirmation.
 
 ## Internet et musique

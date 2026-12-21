@@ -1,5 +1,7 @@
 # Mails et agenda
 
+Avant de relier un compte, vérifie le profil actif dans **Réglages → Personnes**. Chaque profil utilise ses propres comptes.
+
 ## Les mails
 
 Dis « **Jarvis, relie mes mails** » (ou Réglages, **Personnes**, partie Comptes) : une fenêtre te guide pour Gmail, Orange, Free, La Poste, Yahoo, iCloud ou une autre messagerie. Elle essaie la connexion sans rien envoyer, puis range ton adresse et ton mot de passe dans le coffre de Windows (rien n'est écrit dans un fichier). Chaque profil relie sa propre boîte. Outlook, Hotmail et Live ne sont pas encore possibles.

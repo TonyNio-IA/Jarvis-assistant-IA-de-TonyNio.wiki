@@ -1,16 +1,16 @@
 # Questions fréquentes
 
 **Jarvis est-il gratuit ?**
-Oui. La reconnaissance vocale et la voix utilisent des outils gratuits. Pour qu'il réponde à toutes les questions, il faut un assistant IA : Claude (abonnement Pro ou supérieur) ou Gemini (gratuit, mais limité). Voir [[Assistants IA|Assistants-IA]].
+Oui. La reconnaissance vocale et la voix utilisent des outils gratuits. Pour les questions qui dépassent les commandes locales, il faut un assistant IA : Claude (abonnement Pro ou supérieur) ou Gemini (gratuit, mais limité). Voir [[Assistants IA|Assistants-IA]].
 
 **Sur quel PC ?**
-Windows 11 (64 bits), un micro, environ 3 Go libres. Sur un PC modeste, Jarvis passe tout seul en mode léger.
+Windows 10 ou 11 (64 bits), un micro et environ 3 Go libres. Sur un PC modeste, vérifie le mode léger dans **Réglages → Apparence**.
 
 **Quelle langue ?**
 Jarvis parle et comprend le français seulement.
 
 **Windows bloque le fichier d'installation, c'est dangereux ?**
-Non : c'est une protection de Windows 11 contre les petits programmes qui ne sont pas signés par un éditeur payant. Utilise la ligne du Terminal, qui ne désactive rien : voir [[Installation]].
+Un avertissement ne permet pas de conclure que le fichier est sûr ou dangereux. Vérifie sa provenance et son empreinte dans la publication officielle. Garde les protections actives. Voir [[Installation]].
 
 **Mon Jarvis est resté sur une vieille version.**
 Voir [[Mises à jour et dépannage|Mises-a-jour-et-depannage]] : une ligne à coller, puis « Mettre à jour ». Tout est gardé.
@@ -26,3 +26,6 @@ Chaque personne a son profil, sa mémoire, ses mails et son agenda ; Jarvis reco
 
 **Comment contacter le créateur ?**
 « Jarvis, envoie un message à ton créateur », ou Réglages, **Aide**.
+
+**Faut-il rejoindre Discord ?**
+Non. Dans **Réglages → Aide → Assistance**, tu peux signaler un problème, proposer une amélioration ou discuter avec le créateur. Le bouton Discord se trouve dans le sous-onglet **Aide**.

@@ -7,6 +7,8 @@
 - Pour lui couper la parole, dis « Jarvis » ; « stop » ou « tais-toi » le fait taire.
 - Tu peux aussi **écrire** : clique dans la fenêtre de discussion, au-dessus du réacteur, tape ta demande et appuie sur Entrée.
 
+Si le micro est indisponible, la saisie au clavier permet de continuer. Pour choisir un autre micro, écris « change de micro ».
+
 ## Les premiers réglages, à la voix
 
 - « **Jarvis, ma ville est** … » : pour la météo de chez toi.

@@ -2,11 +2,17 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/jarvis.gif" alt="Le réacteur de Jarvis : veille, écoute, réflexion, réponse, rappel" width="300"></p>
 
-**Jarvis est un assistant vocal en français pour Windows 11.** Tu dis « Jarvis », il comprend ta demande, répond à voix haute et agit sur ton PC : ouvrir une application, ranger les fenêtres, lancer de la musique, poser un rappel, lire ou traduire un texte copié, décrire ce qui est à l'écran. Les demandes simples sont traitées sur le PC en une seconde ; les autres sont confiées à un assistant IA (Claude, ou Gemini gratuit).
+**Jarvis est un assistant vocal en français pour Windows 10 et 11 (64 bits).** Tu dis « Jarvis », il comprend ta demande, répond à voix haute et agit sur ton PC : ouvrir une application, ranger les fenêtres, lancer de la musique, poser un rappel, lire ou traduire un texte copié, décrire ce qui est à l'écran. Les commandes locales fonctionnent sans assistant IA. Pour aller plus loin, tu peux relier un assistant. Les services en ligne comme la météo demandent Internet.
 
 Un réacteur animé, toujours visible dans un coin de l'écran, montre ce qu'il fait : il écoute, il réfléchit, il répond.
 
-**Version actuelle : 2.02** · [Toutes les versions](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/releases) · [Le README complet](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio#readme)
+**Version actuelle : 2.18** · [Toutes les versions](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/releases) · [Le README complet](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio#readme)
+
+## Repères pour la version 2.18
+
+- **Le micro ne répond plus ?** Écris dans la fenêtre de discussion pendant que Jarvis réessaie de joindre le micro. [[Dépanner le son|Mises-a-jour-et-depannage]]
+- **Le PC ralentit ?** Dans [[Apparence|Les-reglages]], vérifie le mode léger.
+- **Claude est installé mais ne répond pas ?** [[Vérifier la connexion|Assistants-IA]]
 
 ## Par où commencer
 
@@ -22,12 +28,16 @@ Un réacteur animé, toujours visible dans un coin de l'écran, montre ce qu'il 
 
 ## En vidéo
 
-- [Nouveau : la présentation de Jarvis (9 min)](https://youtu.be/8PO623X-7fw) : J'ai un JARVIS sur mon PC : il fait TOUT à la voix (gratuit, en français).
+- [Installer une IA locale et la relier à Jarvis (6 min)](https://youtu.be/IaNQV7UTMT8)
+
+- [La présentation de Jarvis (9 min)](https://youtu.be/8PO623X-7fw) : J'ai un JARVIS sur mon PC : il fait TOUT à la voix (gratuit, en français).
 - [Installer et utiliser Jarvis de A à Z (13 min)](https://youtu.be/yesA0x9CbMM) : le tutoriel complet, version 1.73.
 - [Tout ce qu'il sait faire (20 min)](https://www.youtube.com/watch?v=xOM06Lr_elk).
 - [La conversation vocale (3 min)](https://youtu.be/37qGZVvGeFQ).
 
 ## Besoin d'aide ?
+
+[Rejoindre le Discord de Jarvis](https://discord.gg/7y6fTYR5VP) est facultatif. Lis le règlement avant de participer. Pour un problème personnel, privilégie le contact intégré.
 
 Dans Jarvis, dis « **Jarvis, envoie un message à ton créateur** », ou ouvre les réglages, rubrique **Aide** : le créateur te répond au même endroit. Si Jarvis ne se met plus à jour, voir [[Mises à jour et dépannage|Mises-a-jour-et-depannage]].
 

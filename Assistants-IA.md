@@ -1,12 +1,18 @@
 # Assistants IA : le cerveau de Jarvis
 
-Jarvis fait seul tout ce qui touche au PC et aux commandes simples. Pour répondre à n'importe quelle question, résumer une page ou écrire un texte, il passe par un assistant IA.
+Les commandes locales comme les minuteurs fonctionnent sans assistant connecté. La météo demande Internet. Pour les questions plus ouvertes, choisis un assistant dans **Réglages → Assistants IA**.
 
 ## Claude, l'assistant principal
 
 - Il faut un **abonnement Claude Pro** (ou supérieur). Jarvis a été conçu pour Claude.
 - Relie-le pendant l'installation, ou plus tard : Réglages, **Assistants IA**, partie Claude (installer, connecter ton compte, changer de compte). Aucun mot de passe ne passe par Jarvis : la connexion se fait dans ton navigateur.
 - La **conversation vocale** (parler à Jarvis comme à une personne) est réservée à Claude Pro ou supérieur.
+
+### Claude est installé mais Jarvis demande encore une connexion
+
+1. Dans **Réglages → Assistants IA**, regarde le bloc Claude. La session de l’application Claude peut être différente de celle de Claude Code utilisée par Jarvis.
+2. Si le compte est déjà relié, clique sur **Actualiser**. Sinon, clique sur **Connecter mon compte**, choisis le compte associé à ton abonnement dans le navigateur et valide la demande.
+3. Reviens dans Jarvis. Si le navigateur ne s’ouvre pas ou que la connexion échoue, indique ce que tu vois dans **Aide → Assistance**. Ne transmets ni mot de passe, ni code, ni clé.
 
 ## Gemini, gratuit pour commencer
 
