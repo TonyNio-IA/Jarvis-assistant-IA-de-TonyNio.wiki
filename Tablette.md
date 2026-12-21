@@ -9,4 +9,10 @@ Utilise ton réseau de confiance et le QR code que tu viens de générer sur ton
 
 Le PC doit être allumé, avec Jarvis lancé. Depuis la tablette, Jarvis discute et répond, ouvre les applications de la tablette et lance des recherches, mais ne fait **aucune action sur le PC ni dans la maison**. Un enfant a un Jarvis qui lui parle comme en mode enfant. « Jarvis, désactive la tablette », sur le PC, referme l'accès.
 
+**Association depuis le PC** · Exemple fictif. Utilise uniquement le code affiché par ton propre PC.
+
+<p align="center"><img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/tablette_association.png" alt="Étapes sur la tablette" width="620"></p>
+
+*Aperçu historique de l’interface Android (Jarvis 1.29). La présentation peut varier.*
+
 <p align="center"><img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/tablette.png" alt="Jarvis sur la tablette" width="100%"></p>

@@ -10,6 +10,8 @@ Les appareils doivent être accessibles depuis le PC. Les besoins de connexion e
 
 En mode enfant, Jarvis n'allume ni la télé, ni l'Apple TV, ni la console.
 
+*Réseau et mot de passe fictifs. Utilise le QR code de ton propre PC.*
+
 <p align="center"><img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/wifi_invite_qr.png" alt="Le QR code du Wi-Fi invité" width="320"></p>
 
 ## Home Assistant et Tuya

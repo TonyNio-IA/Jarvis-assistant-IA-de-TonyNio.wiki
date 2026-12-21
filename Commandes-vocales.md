@@ -2,7 +2,9 @@
 
 Commence chaque phrase par « **Jarvis** ». Les exemples ci-dessous ne sont pas les seules façons de dire : Jarvis comprend beaucoup de variantes, et apprend celles que tu redis autrement. La liste complète, avec une recherche, est dans les réglages, rubrique **Aide**.
 
-<p align="center"><img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/pc_reacteur.png" alt="Le réacteur holographique : discussion, météo, heure, date et jauges" width="40%"> <img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/pc_menu.png" alt="Le menu du clic droit" width="40%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/pc_reacteur.png" alt="Le réacteur holographique : discussion, heure, date et jauges" width="40%"> <img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/pc_menu.png" alt="Le menu du clic droit" width="40%"></p>
+
+*Démonstration avec texte et valeurs de jauges simulés.*
 
 ## Tout de suite, sans assistant IA
 

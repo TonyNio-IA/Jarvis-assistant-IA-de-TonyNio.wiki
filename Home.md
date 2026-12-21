@@ -1,6 +1,8 @@
 # Jarvis, l'assistant vocal de TonyNio
 
-<p align="center"><img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/jarvis.gif" alt="Le réacteur de Jarvis : veille, écoute, réflexion, réponse, rappel" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/jarvis.gif" alt="Jarvis écoute, réfléchit, répond puis revient en veille" width="300"></p>
+
+*Démonstration avec texte et valeurs de jauges simulés.*
 
 **Jarvis est un assistant vocal en français pour Windows 10 et 11 (64 bits).** Tu dis « Jarvis », il comprend ta demande, répond à voix haute et agit sur ton PC : ouvrir une application, ranger les fenêtres, lancer de la musique, poser un rappel, lire ou traduire un texte copié, décrire ce qui est à l'écran. Les commandes locales fonctionnent sans assistant IA. Pour aller plus loin, tu peux relier un assistant. Les services en ligne comme la météo demandent Internet.
 
