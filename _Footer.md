@@ -1,1 +1,1 @@
-Jarvis 2.18 · [Le README complet](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio#readme) · [Toutes les versions](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/releases) · Une question ? Dans Jarvis : « Jarvis, envoie un message à ton créateur ».
+Jarvis 2.22 · [Le README complet](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio#readme) · [Toutes les versions](https://github.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/releases) · Une question ? Dans Jarvis : « Jarvis, envoie un message à ton créateur ».

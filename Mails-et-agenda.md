@@ -1,10 +1,10 @@
 # Mails et agenda
 
-Avant de relier un compte, vérifie le profil actif dans **Réglages → Personnes**. Chaque profil utilise ses propres comptes.
+Avant de relier un compte, vérifie le profil actif dans **Réglages → Profils**. Chaque profil utilise ses propres comptes.
 
 ## Les mails
 
-Dis « **Jarvis, relie mes mails** » (ou Réglages, **Personnes**, partie Comptes) : une fenêtre te guide pour Gmail, Orange, Free, La Poste, Yahoo, iCloud ou une autre messagerie. Elle essaie la connexion sans rien envoyer, puis range ton adresse et ton mot de passe dans le coffre de Windows (rien n'est écrit dans un fichier). Chaque profil relie sa propre boîte. Outlook, Hotmail et Live ne sont pas encore possibles.
+Dis « **Jarvis, relie mes mails** » (ou Réglages, **Comptes**) : une fenêtre te guide pour Gmail, Orange, Free, La Poste, Yahoo, iCloud ou une autre messagerie. Elle essaie la connexion sans rien envoyer, puis range ton adresse et ton mot de passe dans le coffre de Windows (rien n'est écrit dans un fichier). Chaque profil relie sa propre boîte. Outlook, Hotmail et Live ne sont pas encore possibles.
 
 Avec iCloud, il faut un **mot de passe pour app** (sur account.apple.com, « Connexion et sécurité », « Mots de passe pour app »), pas ton mot de passe Apple.
 
@@ -13,6 +13,6 @@ Avec iCloud, il faut un **mot de passe pour app** (sur account.apple.com, « Con
 
 ## L'agenda
 
-Dis « **Jarvis, relie mon agenda** » (ou Réglages, **Personnes**, partie Comptes) : une fenêtre te guide pour Google Agenda, Outlook, iCloud ou tout agenda qui donne un lien « ICS ». Jarvis ne fait que lire l'agenda. Chaque profil relie le sien.
+Dis « **Jarvis, relie mon agenda** » (ou Réglages, **Comptes**) : une fenêtre te guide pour Google Agenda, Outlook, iCloud ou tout agenda qui donne un lien « ICS ». Jarvis ne fait que lire l'agenda. Chaque profil relie le sien.
 
 Ensuite : « c'est quand le dentiste ? », « c'est quand mon prochain rendez-vous ? », « qu'est-ce que j'ai cette semaine ? ». La veille à 19 h, Jarvis rappelle les rendez-vous du lendemain.

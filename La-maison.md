@@ -16,6 +16,11 @@ En mode enfant, Jarvis n'allume ni la télé, ni l'Apple TV, ni la console.
 
 ## Home Assistant et Tuya
 
-La 2.18 peut commander certains appareils déjà associés à Home Assistant, notamment des volets et des aspirateurs compatibles. L’ouverture d’un volet demande une confirmation. La prise en charge dépend de l’appareil et des commandes qu’il expose.
+Pour commencer, vérifie que ton appareil apparaît déjà dans Home Assistant et que tu peux le commander depuis ce service. Pour un appareil **Tuya**, passe aussi par Home Assistant. Jarvis 2.22 ne propose pas de connexion directe à Tuya.
 
-Les réglages de la 2.18 ne proposent pas d’assistant de première association Home Assistant ni de connexion directe à Tuya. Pour vérifier ton cas, précise le type d’appareil et ta version dans **Aide → Assistance**. Ne partage jamais de jeton ni d’adresse privée.
+1. Dis « **Jarvis, configure Home Assistant** » ou ouvre **Réglages → Comptes → Home Assistant → Configurer**.
+2. Dans Jarvis, indique ton serveur. Utilise **Créer un jeton** puis **Coller le jeton**. Garde ce jeton privé.
+3. Clique sur **Tester la connexion**. En cas d’échec, vérifie que Home Assistant est joignable depuis ce PC.
+4. Choisis l’appareil, donne-lui un nom vocal, clique sur **Autoriser** puis **Enregistrer**.
+
+Les commandes disponibles dépendent de l’appareil. Si tu demandes de l’aide, précise le type d’appareil et l’étape qui bloque. Ne publie ni adresse privée, ni identifiant, ni jeton.

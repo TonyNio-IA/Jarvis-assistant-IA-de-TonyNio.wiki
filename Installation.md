@@ -9,7 +9,7 @@
 
 ## Méthode recommandée : une ligne dans le Terminal
 
-$\color{limegreen}{\textsf{\textbf{(méthode recommandée)}}}$
+$\color{limegreen}{\textsf{\textbf{(méthode recommandée, elle marche sur tous les PC)}}}$
 
 1. Appuie sur la touche **Windows + X**, puis choisis **Terminal** (ou **Windows PowerShell**).
 2. Copie cette ligne, colle-la dans la fenêtre (clic droit), puis appuie sur **Entrée** :
@@ -39,7 +39,7 @@ En cas de blocage, garde les protections Windows actives. Vérifie la provenance
 *Exemple d’une installation sans Claude. La progression illustrée est simulée.*
 
 1. **Réponds aux questions** : ton prénom, ta ville et son code postal, la voix de Jarvis (homme ou femme), s'il te tutoie ou te vouvoie, et si tu veux utiliser ton abonnement Claude (tu pourras le relier plus tard).
-2. Lis les conditions puis choisis le rapport **minimal** (technique) ou **complet** (inclut aussi des échanges avec Jarvis). Tu peux annuler ou modifier ton choix plus tard dans **Vie privée**.
+2. Lis les conditions et choisis ce que tu souhaites partager. Avec **Rien** ou **Rapport technique**, les rapports ne transmettent jamais ta voix. Le **rapport complet** peut inclure des échanges et de courts extraits de demandes ratées. Tu peux modifier ce choix dans **Réglages → Rapports**. [[Voir les limites et la durée de conservation|FAQ]]
 3. L’installation se fait toute seule, en 10 à 20 minutes environ. Elle met en place Python 3.14, les composants Microsoft Visual C++ (Windows demande ton autorisation : réponds **Oui**), Jarvis et ses modèles vocaux dans `C:\Jarvis`, Claude Code si tu l'as choisi, et un raccourci sur le Bureau et au démarrage de Windows.
 4. **Si tu as choisi Claude**, ton navigateur s'ouvre : connecte-toi à ton compte Claude, accepte l'autorisation, puis reviens dans l'installateur.
 5. **À la fin, Jarvis démarre.** Le premier lancement prend une minute ou deux (il télécharge son second modèle vocal).
@@ -47,3 +47,7 @@ En cas de blocage, garde les protections Windows actives. Vérifie la provenance
 Après l’installation, vérifie la version dans **Réglages → À propos**. La version installée peut différer de la dernière publication.
 
 Ensuite : [[Premiers pas|Premiers-pas]].
+
+## Après le premier démarrage
+
+Une nouvelle installation démarre sur la version stable, actuellement **2.21**. La dernière version publique est **2.22**. Dis « Jarvis, quelle est ta version ? », puis « Jarvis, cherche les mises à jour ». [[Découvrir les commandes vocales|Commandes-vocales]]

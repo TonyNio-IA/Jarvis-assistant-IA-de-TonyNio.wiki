@@ -14,7 +14,21 @@ Commence chaque phrase par « **Jarvis** ». Les exemples ci-dessous ne sont pas
 - **Calculs et conversions** : « combien font 15 % de 80 ? », « 3 miles en kilomètres », « 50 dollars en euros ».
 - **Son** : « monte le son », « baisse le son de Chrome », « mets le son de Spotify à 30 », « coupe le son de Discord ».
 
-## Exemples en 2.18
+## À essayer avec Jarvis 2.22
+
+| Ce que tu veux faire | Ce que tu peux dire |
+|---|---|
+| Vérifier ta version | « Jarvis, quelle est ta version ? » |
+| Chercher une mise à jour | « Jarvis, cherche les mises à jour » |
+| Changer de micro | « Jarvis, change de micro » |
+| Vérifier le son et la connexion | « Jarvis, fais un diagnostic » |
+| Alléger l’affichage | « Jarvis, active le mode léger » |
+| Connecter des appareils | « Jarvis, configure Home Assistant » |
+| Obtenir un code privé de liaison | « Jarvis, relie mon Discord » |
+
+Si Jarvis ne t’entend pas, clique au-dessus du réacteur, écris ta demande et appuie sur **Entrée**. [[Dépanner le micro|Mises-a-jour-et-depannage]] · [[Relier la maison|La-maison]] · [[Comprendre la liaison Discord|FAQ]]
+
+## Autres exemples
 
 - **Météo** — Après « Quel temps fait-il à Paris ? », tu peux enchaîner avec « Et Nantes ? » ou rectifier avec « Lyon plutôt ».
 - **Mémoire et rappels** — Jarvis distingue mieux une information à retenir, comme « je dois porter des lunettes », d’une tâche à faire à une heure précise.

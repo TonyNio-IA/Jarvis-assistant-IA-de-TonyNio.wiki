@@ -2,7 +2,7 @@
 
 ## Les mises à jour
 
-Jarvis vérifie les mises à jour au démarrage. Une version facultative demande ton accord. Une mise à jour obligatoire peut démarrer automatiquement, parfois après un délai. La 2.18 précise dans le diagnostic ce qui retarde son lancement. Tes réglages, souvenirs, rappels et listes sont conservés.
+Jarvis vérifie les mises à jour au démarrage. Une version facultative demande ton accord. Une mise à jour obligatoire peut démarrer automatiquement, parfois après un délai. Jarvis précise dans le diagnostic ce qui retarde son lancement. Tes réglages, souvenirs, rappels et listes sont conservés.
 
 À la voix : « **cherche les mises à jour** », « **mets-toi à jour** », « **quelle est ta version ?** », « **quoi de neuf ?** ».
 
@@ -25,14 +25,14 @@ Ensuite, les mises à jour se font de nouveau toutes seules. Voir aussi [la disc
 
 ## Le micro ne répond plus
 
-Écris dans la fenêtre de discussion au-dessus du réacteur. En 2.18, Jarvis réessaie de joindre le périphérique. Écris « change de micro » pour choisir une autre entrée. Vérifie aussi le micro sélectionné et son niveau dans les paramètres de son de Windows. Si le problème revient à la sortie de veille, précise-le dans **Aide → Assistance**.
+Écris dans la fenêtre de discussion au-dessus du réacteur. Jarvis réessaie de joindre le périphérique. Écris « change de micro » pour choisir une autre entrée. Vérifie aussi le micro sélectionné et son niveau dans les paramètres de son de Windows. Si le problème revient à la sortie de veille, précise-le dans **Aide → Assistance**.
 
 ## Autres soucis
 
 - **Windows bloque le fichier** — Garde les protections actives et vérifie la provenance du fichier. Voir [[Installation]].
-- **Jarvis n'entend pas ou comprend mal** : « fais un diagnostic » vérifie le micro, le haut-parleur, la reconnaissance vocale, l'assistant IA, la connexion et le disque (aussi dans Réglages, **Mon PC**, partie Santé). Tu peux lui apprendre tes mots : « quand tu entends mes mots, c'est mets-moi ».
+- **Jarvis n'entend pas ou comprend mal** : « fais un diagnostic » vérifie le micro, le haut-parleur, la reconnaissance vocale, l'assistant IA, la connexion et le disque (aussi dans Réglages, **Santé**). Tu peux lui apprendre tes mots : « quand tu entends mes mots, c'est mets-moi ».
 - **Un assistant IA ne répond pas** : Jarvis dit pourquoi ; voir [[Assistants IA|Assistants-IA]].
-- **PC modeste** : le **mode léger** (Réglages, Apparence ou Mon PC) remet l'ancien réacteur, plus économe.
+- **PC modeste** : le **mode léger** (Réglages → Système) remet l'ancien réacteur, plus économe.
 - **Jarvis plante** : un gardien le relance tout seul ; « Jarvis, redémarre-toi » le relance aussi.
 
 ## Écrire au créateur

@@ -24,7 +24,7 @@ Après une nouvelle installation, Jarvis fait connaissance pendant les première
 Sans assistant IA, Jarvis fait déjà beaucoup sur le PC (heure, météo, minuteurs, rappels, fenêtres, musique, applications). Pour qu'il réponde à n'importe quelle question :
 
 - **Claude** (abonnement Pro ou supérieur) : l'assistant principal, relié pendant l'installation ou plus tard dans les réglages.
-- **Gemini** (Google) : gratuit, mais limité. Réglages, **Assistants IA**, « **Me guider pas à pas** » : quelques minutes suffisent.
+- **Gemini** (Google) : gratuit, mais limité. Réglages, **Assistants**, « **Me guider pas à pas** » : quelques minutes suffisent.
 
 Détails : [[Assistants IA|Assistants-IA]].
 

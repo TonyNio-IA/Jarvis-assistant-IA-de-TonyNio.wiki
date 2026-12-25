@@ -1,6 +1,8 @@
 # Les réglages
 
-Tout se règle sans toucher à un fichier : clic droit sur le réacteur puis « Réglages… », ou « **Jarvis, ouvre les réglages** ». La rubrique Apparence affiche un aperçu du réacteur. Les réglages sont rangés en 10 catégories, avec une barre de recherche et un mode **Essentiel** (par défaut) ou **Avancé**.
+Dis « **Jarvis, ouvre les réglages** » ou fais un clic droit sur le réacteur et choisis **Réglages**. Utilise la recherche pour trouver une option, par exemple « micro », « mode léger » ou « Discord ».
+
+*Les illustrations peuvent montrer une ancienne disposition. Pour retrouver une option, utilise les noms ci-dessous.*
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/TonyNio-IA/Jarvis-assistant-IA-de-TonyNio/main/docs/reglages_assistants.png" alt="Réglages, Assistants IA" width="49%">
@@ -14,13 +16,16 @@ Tout se règle sans toucher à un fichier : clic droit sur le réacteur puis « 
 | Catégorie | Ce qu'on y trouve |
 |---|---|
 | **Accueil** | Les deux essentiels (les assistants IA et la mémoire), puis toutes les catégories. |
-| **Assistants IA** | Relier Claude, l'assistant principal, ou brancher Gemini (gratuit, mais limité) et d'autres assistants de secours. |
+| **Assistants** | Relier Claude, l'assistant principal, ou brancher Gemini (gratuit, mais limité) et d'autres assistants de secours. |
 | **Mémoire** | Ce que Jarvis a retenu, et Obsidian (gratuit) pour lire, corriger et voir sa mémoire en graphique. |
-| **Voix et son** | Bips, voix d'homme ou de femme, vitesse, micro et mot d'appel, conversation vocale (abonnement Claude Pro ou supérieur). |
-| **Apparence** | Thèmes (Vice City, Galaxie, Forêt, Graphite…) ou le tien, la nuit, taille et place du réacteur, Horizon, Astra et mode léger. |
-| **Personnes** | Les profils du foyer, le mode enfant, l'agenda et la boîte mail de chaque profil. |
-| **Vie privée** | Les rapports (rien, technique ou complet), « Voir ce qui partirait », « Effacer mes données », l'historique. |
-| **Mon PC** | Démarrage avec Windows, boutons des fenêtres, sauvegarde et restauration, « Par défaut », alertes, santé du PC. |
+| **Son** | Choix du micro, écoute, voix et bips. |
+| **Apparence** | Thèmes (Vice City, Galaxie, Forêt, Graphite…) ou le tien, la nuit, taille et place du réacteur, Horizon et Astra. |
+| **Profils** | Choisir le profil actif et gérer le mode enfant. |
+| **Comptes** | Relier la messagerie, l’agenda ou [[Home Assistant|La-maison]]. |
+| **Rapports** | Choisir Rien, technique ou complet. [[Comprendre les extraits audio|FAQ]]. |
+| **Historique** | Retrouver les demandes précédentes. |
+| **Système** | Mode léger et démarrage de Jarvis. |
+| **Santé** | Diagnostic du PC. |
 | **Aide** | Écrire au créateur (problème, amélioration, tchat), ses réponses, et toutes les commandes avec une recherche. |
 | **À propos** | La version, les mises à jour, et « Désinstaller Jarvis… ». |
 
@@ -28,8 +33,8 @@ Ce qui est envoyé, et pourquoi : [la page de confidentialité](https://github.c
 
 ## Adapter l’affichage au PC
 
-Dans **Apparence → Performances et mode léger**, choisis **Automatique** pour que Jarvis réévalue le matériel dès la sélection. **Toujours** impose le réacteur léger. **Jamais** empêche le passage automatique. Si l’affichage saccade, essaie **Toujours** puis compare la fluidité.
+Dans **Réglages → Système → Mode léger**, choisis **Automatique** pour que Jarvis réévalue le matériel dès la sélection. **Toujours** impose le réacteur léger. **Jamais** empêche le passage automatique. Si l’affichage saccade, essaie **Toujours** puis compare la fluidité.
 
 ## Trouver le bon contact
 
-**Aide → Assistance** ouvre les signalements, les idées et la discussion avec le créateur. L’onglet voisin **Aide** contient les commandes et l’invitation Discord.
+Ouvre **Aide → Assistance** pour écrire au créateur, proposer une idée ou signaler un problème. La [[liaison avec Discord|FAQ]] reste facultative.
